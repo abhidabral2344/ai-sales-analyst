@@ -1,0 +1,7 @@
+pandas
+plotly
+streamlit
+google-genai
+sqlalchemy
+pymysql
+cryptography
