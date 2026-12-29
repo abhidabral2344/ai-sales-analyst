@@ -23,7 +23,7 @@ SELECT sub_category, ROUND(SUM(profit),2) AS total_profit
 FROM sales
 GROUP BY sub_category
 HAVING SUM(profit) < 0
-ORDER BY total_profit
+ORDER BY total_profit;
 
 SELECT sub_category,
        ROUND(AVG(discount)*100,1) AS avg_discount_pct,
