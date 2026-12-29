@@ -11,5 +11,5 @@ A dashboard where you can ask sales questions in plain English.
 ## Run
 Add your own Sales.csv, then:
 1. pip install -r requirements.txt
-2. python clean.py
+2. python clean_final.py
 3. streamlit run app2.py
