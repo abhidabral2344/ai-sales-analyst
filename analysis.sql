@@ -60,6 +60,4 @@ ORDER BY total_profit;
 
 
 
-GROUP BY discount
-ORDER BY discount;
 
