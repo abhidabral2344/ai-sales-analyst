@@ -49,3 +49,17 @@ FROM sales
 GROUP BY discount
 ORDER BY discount;
 
+
+
+-- Loss-making states-------
+SELECT state, ROUND(SUM(profit),2) AS total_profit
+FROM sales
+GROUP BY state
+HAVING SUM(profit) < 0
+ORDER BY total_profit;
+
+
+
+GROUP BY discount
+ORDER BY discount;
+
